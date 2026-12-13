@@ -19,7 +19,7 @@
     "@screenforge/project-format": "workspace:*",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "convex": "^1.43.0",
+    "convex": "^1.48.0",
     "fabric": "^7.4.0",
     "fast-png": "^8.0.0",
     "idb": "^8.0.3",
