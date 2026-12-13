@@ -91,6 +91,6 @@
     "vercel": "59.15.1"
   },
   "dependencies": {
-    "convex": "^1.43.0"
+    "convex": "^1.48.0"
   }
 }
